@@ -41,3 +41,4 @@ npm install
 
 # rodar projeto
 npm run dev
+
