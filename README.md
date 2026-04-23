@@ -30,7 +30,6 @@ Aplicação web desenvolvida com React para gerenciamento de tarefas, com foco e
 
 ## 💻 Como rodar o projeto
 
-```bash
 # clonar repositório
 git clone https://github.com/GabrielaValter/task-dashboard-react.git
 
